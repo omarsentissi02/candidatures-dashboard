@@ -446,8 +446,40 @@
 </div>
 
 <script>
-  let data = JSON.parse(localStorage.getItem('candidatures') || '[]');
-  let currentFilter = 'all';
+let data = JSON.parse(localStorage.getItem('candidatures') || '[
+{"company":"Atlantic Group","role":"Candidature spontanée","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Veepee","role":"Alternance E-commerce","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Chanel","role":"Alternance Marketing","status":"refus","date":"25/03/2026","notes":""},
+{"company":"Edits","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Galeries Lafayette","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Savencia","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Thales","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Coty","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Schneider Electric","role":"Alternance Marketing","status":"refus","date":"25/03/2026","notes":""},
+{"company":"Arkema","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Groupe M6","role":"Alternance Marketing","status":"refus","date":"25/03/2026","notes":""},
+{"company":"Google","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"FAYAT Energie","role":"Candidature spontanée","status":"postule","date":"25/03/2026","notes":""},
+{"company":"CERP","role":"Alternance Trade Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Bouygues Telecom","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"BMW Group","role":"Alternance CRM Digital","status":"postule","date":"25/03/2026","notes":""},
+{"company":"NAOS","role":"Alternance CRM Digital","status":"refus","date":"25/03/2026","notes":""},
+{"company":"Amazon","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Natran","role":"Alternance Marketing & Communication","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Capgemini","role":"Alternance Communication","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Supermarché Match","role":"Alternance Digital","status":"postule","date":"25/03/2026","notes":""},
+{"company":"TotalEnergies","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Airbus","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Sidel","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Vertbaudet","role":"Alternance E-commerce","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Skydoo","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Cromology","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Groupe SEB","role":"Alternance Marketing","status":"refus","date":"25/03/2026","notes":""},
+{"company":"Roullier","role":"Candidature spontanée","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Lidl","role":"Alternance Marketing","status":"postule","date":"25/03/2026","notes":""},
+{"company":"Orange","role":"Alternance Marketing","status":"refus","date":"25/03/2026","notes":""}
+]');
+ let currentFilter = 'all';
   let editingNoteId = null;
 
   const statusConfig = {
